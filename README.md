@@ -10,7 +10,6 @@ Hello 👋, je suis Yacine, étudiant en 2ème année de BTS SIO !<br>
 
 # 📊 Mes stats sur Github :
 ![](https://github-readme-stats.shion.dev/api?username=yacinehrc&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=yacinehrc&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=yacinehrc&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
